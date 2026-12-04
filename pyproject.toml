@@ -1,0 +1,3 @@
+[tool.ruff.lint.per-file-ignores]
+"devices/models.py" = ["RUF012"]
+"devices/migrations/*.py" = ["RUF012"]
