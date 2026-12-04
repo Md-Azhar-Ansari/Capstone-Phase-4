@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 .venv/
 __pycache__/
 .pytest_cache/
@@ -8,3 +9,20 @@ netpulse.db
 !.env.example
 **/node_modules/
 fastapi_frontend/dist/
+=======
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+
+# Django
+db.sqlite3
+*.sqlite3
+*.db
+staticfiles/
+.env
+
+# OS/editor
+.DS_Store
+.vscode/
+>>>>>>> c0164bad8fea886ea239827fb0a8223b6696b777
